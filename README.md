@@ -1,4 +1,4 @@
-# 👁️ colorvision — Real-Time Colour Accessibility Tool
+# colorvision — Real-Time Colour Accessibility Tool
 
 ![Workday Hackathon](https://img.shields.io/badge/Workday_%C3%97_CS%2B%2B_Hackathon-Winner-0051C8?style=for-the-badge&logo=workday&logoColor=white)
 ![Best Innovation Award](https://img.shields.io/badge/Award-Best_Innovation_1st_Place-FFD700?style=for-the-badge&logo=trophy&logoColor=black)
@@ -8,11 +8,11 @@
 
 An intelligent, context-preserving visual transformation pipeline designed to help individuals with **Color Vision Deficiency (CVD)** distinguish critical color differences in visual media and real-world environments.
 
-> 🏆 **Double Award Winner**: Awarded **1st Place for Best Innovation** and the **People's Choice Award** at the **Workday × CS++ Society Hackathon**.
+> Awarded **1st Place for Best Innovation** and the **People's Choice Award** at the **Workday × CS++ Society Hackathon**.
 
 ---
 
-## 📽️ Presentation, Videos & Demo Deck
+## Presentation, Videos & Demo Deck
 
 <p align="left">
   <a href="https://canva.link/9z9g4qodt1cffcr" target="_blank">
@@ -24,7 +24,7 @@ An intelligent, context-preserving visual transformation pipeline designed to he
 
 ---
 
-## 🎯 The Problem
+## The Problem
 
 Over **300 million people** worldwide live with Color Vision Deficiency (affecting 1 in 12 men and 1 in 200 women):
 * **Protanopia**: Reduced sensitivity to red light, causing confusion between reds, greens, and browns.
@@ -39,7 +39,7 @@ Standard color-blind filters often wash out or unnaturally tint the entire image
 
 ---
 
-## 💡 The Solution: ColorVision
+## The Solution: ColorVision
 
 **ColorVision** approaches color correction as a **data-driven transformation pipeline**:
 
@@ -49,7 +49,7 @@ Standard color-blind filters often wash out or unnaturally tint the entire image
 
 ---
 
-## 🚀 Future Vision: AR Smart Glasses
+## Future Vision: AR Smart Glasses
 
 The long-term vision of ColorVision is ambient assistive technology:
 * **AR Integration**: Deploying the color transformation pipeline onto **augmented reality smart glasses** (e.g., optical see-through displays).
@@ -57,7 +57,7 @@ The long-term vision of ColorVision is ambient assistive technology:
 
 ---
 
-## 🛠️ Technology & Methodology
+## Technology & Methodology
 
 * **Programming Language**: `Python`
 * **Core Domains**: Data Transformation Pipelines, Computer Vision Concepts, Human-Computer Interaction (HCI), Inclusive Design.
@@ -65,16 +65,16 @@ The long-term vision of ColorVision is ambient assistive technology:
 
 ---
 
-## 🏆 Hackathon Recognition
+## Hackathon Recognition
 
-* 🥇 **Best Innovation Award** — *Workday × CS++ Society Hackathon*  
+* **Best Innovation Award** — *Workday × CS++ Society Hackathon*  
   *Recognized by industry judges from Workday for technological ingenuity, technical feasibility, and social impact.*
-* 🗳️ **People's Choice Award** — *Workday × CS++ Society Hackathon*  
+* **People's Choice Award** — *Workday × CS++ Society Hackathon*  
   *Voted the community favorite project across all participating teams.*
 
 ---
 
-## 👩‍💻 Author & Project Lead
+## Author & Project Lead
 
 **Winnie Tan**  
 BSc in Data Science and Artificial Intelligence — Technological University Dublin (TU Dublin)  
