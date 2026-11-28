@@ -20,7 +20,7 @@ An intelligent, context-preserving visual transformation pipeline designed to he
   </a>
 </p>
 
-🔗 **Direct Canva Presentation & Video Link**: [**canva.link/9z9g4qodt1cffcr**](https://canva.link/9z9g4qodt1cffcr)
+**Direct Canva Presentation & Video Link**: [**canva.link/9z9g4qodt1cffcr**](https://canva.link/9z9g4qodt1cffcr)
 
 ---
 
