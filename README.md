@@ -8,7 +8,7 @@
 
 An intelligent, context-preserving visual transformation pipeline designed to help individuals with **Color Vision Deficiency (CVD)** distinguish critical color differences in visual media and real-world environments.
 
-> Awarded **1st Place for Best Innovation** and the **People's Choice Award** at the **Workday × CS++ Society Hackathon**.
+> Awarded **Best Innovation** and **People's Choice Award** at **Workday × CS++ Society Hackathon 2026**.
 
 ---
 
