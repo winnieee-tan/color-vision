@@ -8,12 +8,6 @@ An intelligent, context-preserving visual transformation pipeline designed to he
 
 ## Presentation, Videos & Demo Deck
 
-<p align="left">
-  <a href="https://canva.link/9z9g4qodt1cffcr" target="_blank">
-    <img src="https://img.shields.io/badge/Watch_Videos_%26_Slide_Deck-Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="View Presentation on Canva" />
-  </a>
-</p>
-
 **Direct Canva Presentation & Video Link**: [**canva.link/9z9g4qodt1cffcr**](https://canva.link/9z9g4qodt1cffcr)
 
 ---
