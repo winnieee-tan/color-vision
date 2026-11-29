@@ -1,8 +1,8 @@
-# Real-Time Colour Accessibility Tool
+# colorvision — Real-Time Colour Accessibility Tool
 
-An intelligent, context-preserving visual transformation pipeline designed to help individuals with **Color Vision Deficiency (CVD)** distinguish critical color differences in visual media and real-world environments.
+An assistive color transformation prototype designed to help individuals with **Color Vision Deficiency (CVD)** distinguish critical color differences in visual media and digital interfaces.
 
-> Awarded **Best Innovation** and **People's Choice Award** at **Workday × CS++ Society Hackathon 2026**.
+> **Double Award Winner**: Awarded **1st Place for Best Innovation** and the **People's Choice Award** at the **Workday × CS++ Society Hackathon 2026**.
 
 ---
 
@@ -15,29 +15,78 @@ An intelligent, context-preserving visual transformation pipeline designed to he
 ## The Problem
 
 Over **300 million people** worldwide live with Color Vision Deficiency (affecting 1 in 12 men and 1 in 200 women):
+
 * **Protanopia**: Reduced sensitivity to red light, causing confusion between reds, greens, and browns.
-* **Tritanopia**: Inability to distinguish blue and yellow shades.
+* **Tritanopia**: Reduced sensitivity to blue light, causing difficulty distinguishing between blues and yellows.
 
-In everyday life, this creates significant accessibility barriers:
-* Critical UI status indicators (error vs. success states).
-* Traffic signals, warning markers, and public transit maps.
-* Complex data visualizations, financial charts, and medical imaging.
+In daily digital and physical environments, this causes real accessibility barriers:
+* Critical UI status indicators (error vs. success states that rely purely on red vs. green).
+* Traffic signals, warning signs, and transit route maps.
+* Data visualizations, financial charts, and scientific plots.
 
-Standard color-blind filters often wash out or unnaturally tint the entire image, destroying natural lighting and contextual contrast.
-
----
-
-## The Solution: ColorVision
-
-**ColorVision** approaches color correction as a **data-driven transformation pipeline**:
-
-1. **Context-Preserving Transformation**: Rather than applying a blanket tint, ColorVision analyzes the chromatic distribution of the scene and selectively remaps confusable color vectors while maintaining luminance balance.
-2. **Personalized Profiles**: Supports custom transformation matrices calibrated specifically for **Protanopia** and **Tritanopia**.
-3. **Real-Time Video Ready**: Architected to process streaming video frames with minimal computational overhead.
+Standard color-blind filters often apply a blanket color tint over the entire screen, which washes out natural lighting and destroys contextual contrast.
 
 ---
 
-## Future Vision: AR Smart Glasses
+## The Solution: Daltonization
+
+**ColorVision** uses the **Daltonization** method to selectively enhance contrast without washing out the entire image:
+
+1. **LMS Cone Space Simulation**: Converts standard RGB colors into LMS cone response coordinates (Hunt-Pointer-Estevez model) to simulate how a person with Protanopia or Tritanopia perceives the scene.
+2. **Error Calculation**: Calculates the lost color information vector:
+   $$\text{Error} = \text{Original Image} - \text{Simulated Image}$$
+3. **Contrast Redistribution**: Shifts the lost color difference into spectral channels that the viewer *can* clearly perceive (e.g. shifting red contrast into blue and luminance variations for protanopes).
+4. **Context Preservation**: Retains natural background brightness, edge sharpness, and scene context.
+
+---
+
+## Repository Structure
+
+```text
+colorvision/
+├── colorvision.py      # Core Daltonization & simulation script
+├── requirements.txt    # Python dependencies (numpy, Pillow, matplotlib)
+├── .gitignore          # Cache and output ignore rules
+└── README.md           # Project documentation and Canva presentation links
+```
+
+---
+
+## How to Run Locally
+
+### 1. Requirements
+
+Install dependencies using pip:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Run the Demo Comparison
+
+Running `colorvision.py` generates a synthetic test chart and displays a 4-panel comparison (Original, Simulated, Daltonized Corrected, and Corrected Simulated):
+
+```bash
+python colorvision.py --demo
+```
+
+### 3. Correct an Image
+
+To process a specific image for **Protanopia** (red-blindness):
+
+```bash
+python colorvision.py -i input.jpg -d protanopia -o corrected_protanopia.png
+```
+
+To process an image for **Tritanopia** (blue-blindness):
+
+```bash
+python colorvision.py -i input.jpg -d tritanopia -o corrected_tritanopia.png
+```
+
+---
+
+## Future Direction: AR Smart Glasses
 
 The long-term vision of ColorVision is ambient assistive technology:
 * **AR Integration**: Deploying the color transformation pipeline onto **augmented reality smart glasses** (e.g., optical see-through displays).
@@ -45,11 +94,11 @@ The long-term vision of ColorVision is ambient assistive technology:
 
 ---
 
-## Technology & Methodology
+## Technology & Tools
 
-* **Programming Language**: `Python`
-* **Core Domains**: Data Transformation Pipelines, Computer Vision Concepts, Human-Computer Interaction (HCI), Inclusive Design.
-* **Mathematical Approach**: LMS cone-response color space modeling, channel remapping, and contrast maximization.
+* **Language**: Python 3.x
+* **Core Libraries**: NumPy, Pillow (PIL), Matplotlib
+* **Core Concepts**: LMS cone-response color space modeling, channel remapping, inclusive design, accessible user experience
 
 ---
 
