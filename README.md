@@ -1,11 +1,5 @@
 # Real-Time Colour Accessibility Tool
 
-![Workday Hackathon](https://img.shields.io/badge/Workday_%C3%97_CS%2B%2B_Hackathon-Winner-0051C8?style=for-the-badge&logo=workday&logoColor=white)
-![Best Innovation Award](https://img.shields.io/badge/Award-Best_Innovation_1st_Place-FFD700?style=for-the-badge&logo=trophy&logoColor=black)
-![People's Choice](https://img.shields.io/badge/Award-People's_Choice-FF69B4?style=for-the-badge&logo=heart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Accessibility](https://img.shields.io/badge/Focus-Accessibility_%26_Inclusion-4CAF50?style=for-the-badge)
-
 An intelligent, context-preserving visual transformation pipeline designed to help individuals with **Color Vision Deficiency (CVD)** distinguish critical color differences in visual media and real-world environments.
 
 > Awarded **Best Innovation** and **People's Choice Award** at **Workday × CS++ Society Hackathon 2026**.
