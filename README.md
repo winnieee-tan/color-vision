@@ -1,4 +1,4 @@
-# colorvision — Real-Time Colour Accessibility Tool
+# color-vision — Real-Time Colour Accessibility Tool
 
 An assistive color transformation prototype designed to help individuals with **Color Vision Deficiency (CVD)** distinguish critical color differences in visual media and digital interfaces.
 
@@ -43,7 +43,7 @@ Standard color-blind filters often apply a blanket color tint over the entire sc
 ## Repository Structure
 
 ```text
-colorvision/
+color-vision/
 ├── colorvision.py      # Core Daltonization & simulation script
 ├── requirements.txt    # Python dependencies (numpy, Pillow, matplotlib)
 ├── .gitignore          # Cache and output ignore rules
